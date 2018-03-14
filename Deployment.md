@@ -27,3 +27,13 @@
    b. `cd /home/projecta/deployment`
    c. `make migrate`
 6. Check and do some testing on the staging server.
+
+## Deployment to Production
+1. Go to deployment directory (i.e. `projecta/deployment`)
+2. Check out `develop` branch and make sure it's up to date with `develop` branch in `https://github.com/kartoza/projecta`
+3. Decide the version that you want to deploy, (e.g. 1.7.12). Then run `./deploy_to_production.sh 1.7.12`. Press `y` to continue.
+5. Do migration to the staging server if needed:
+   a. Run `ssh changelog.qgis.org`
+   b. `cd /home/projecta/deployment`
+   c. `make migrate`
+6. Check and do some testing on the production server.
