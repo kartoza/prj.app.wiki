@@ -8,7 +8,7 @@
 1. Mark string to be translated:
    1. In Python code: `_('string')`
    2. Simple text in a template: `{% trans 'simple string' %}`
-   3. Complex text in a template: `{% blocktrans %}Complex {{ title }} {% endblocktrans %}`
+   3. Complex text in a template: `{% blocktrans with title=module.title %}Complex {{ title }} {% endblocktrans %}`
 2. Run `make update-translation-strings` to retrieve all string in the project to .po file. For some reason, this takes a long time 😢.
 3. Run `push-translation-source` to push the string and the translation to transifex.
 4. Translate in transifex.
