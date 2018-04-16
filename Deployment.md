@@ -1,5 +1,5 @@
 ## Requirements:
-- You can access the production server and staging server, and name it properly as `staging.changelog.qgis.org` and `changelog.qgis.org`
+- You can access the production server and staging server, and name it properly as `staging.changelog.kartoza.com` and `changelog.kartoza.com` by creating appropriate entries in your ```.ssh/config```
 - You have `develop` branch
 - You have a remote repository called `upstream` that mapped to `git@github.com:kartoza/projecta.git`
 
