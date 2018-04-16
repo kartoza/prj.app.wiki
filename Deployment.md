@@ -5,8 +5,9 @@
 
 ## Deployment to Staging
 1. Go to deployment directory (i.e. `projecta/deployment`)
-2. Check out `develop` branch and make sure it's up to date with `develop` branch in `https://github.com/kartoza/projecta`
-3. Run `./tag_and_deploy_to_staging.sh` to see the latest tag. Press CTRL+C to abort it. Sample output:
+2. Check out `develop` branch and make sure it's up to date with `develop` branch in `https://github.com/kartoza/projecta`.
+3. To make sure it is up to date, on your local `develop` branch do `git pull` and `git fetch`. It will update your local machine with the latest code and tag.
+4. Run `./tag_and_deploy_to_staging.sh` to see the latest tag. Press CTRL+C to abort it. Sample output:
    ```
    estragon:deployment ismailsunni$ ./tag_and_deploy_to_staging.sh 
    Use this to tag a version on your local
@@ -21,12 +22,12 @@
    Are you sure you want to continue? 
    ```
    In that case, your current tag is 1.7.11. 
-4. Decide the next tag, (e.g. 1.7.12). Then run `./tag_and_deploy_to_staging.sh 1.7.12`. Press `y` to continue.
-5. Do migration to the staging server if needed:
+5. Decide the next tag, (e.g. 1.7.12). Then run `./tag_and_deploy_to_staging.sh 1.7.12`. Press `y` to continue.
+6. Do migration to the staging server if needed:
    a. Run `ssh staging.changelog.qgis.org`
    b. `cd /home/projecta/deployment`
    c. `make migrate`
-6. Check and do some testing on the staging server.
+7. Check and do some testing on the staging server.
 
 ## Deployment to Production
 1. Go to deployment directory (i.e. `projecta/deployment`)
